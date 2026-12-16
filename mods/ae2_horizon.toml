@@ -12,14 +12,14 @@ Tested on Horizon Nightly `nightly-2026-12-13-7ec3f5b` for Minecraft 26.3.
 ### Credits and licenses
 Original Applied Energistics 2 by TeamAppliedEnergistics, AlgorithmX2 and the [AE2 contributors](https://github.com/AppliedEnergistics/Applied-Energistics-2/graphs/contributors). The Rust implementation builds on [Joeypc6's AE2-Sunrise](https://github.com/Joeypc6/AE2-Sunrise/tree/a5c364f). The code is distributed under LGPL 3.0 or later.
 
-The [AE2 26.3.3-alpha NeoForge](https://modrinth.com/mod/ae2/version/xByGLM4z) textures and models are credited to Ridanisaurus Rid (copyright 2020) and AlgorithmX2 et al. (copyright 2013–2020), including the Inscriber block model by Sea_Kerman. The art and Horizon adaptations are distributed under [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/). The AE2 text and translations are under CC0 1.0, as described in the [upstream notices](https://github.com/AppliedEnergistics/Applied-Energistics-2/blob/v26.3.3-alpha/README.md#license).
+The [AE2 26.3.3-alpha NeoForge](https://modrinth.com/mod/ae2/version/xByGLM4z) textures and models are credited to Ridanisaurus Rid (copyright 2020) and AlgorithmX2 et al. (copyright 2013–2020), including the Inscriber block model by Sea_Kerman. The art and Horizon adaptations are distributed under [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/). The catalog icon uses the original Applied Energistics 2 artwork, credited to TeamAppliedEnergistics and AlgorithmX2 et al. under the same license. The AE2 text and translations are under CC0 1.0, as described in the [upstream notices](https://github.com/AppliedEnergistics/Applied-Energistics-2/blob/v26.3.3-alpha/README.md#license).
 """
 authors = ["TeamAppliedEnergistics", "AlgorithmX2 et al.", "Joeypc6"]
 owners = ["gtlux34"]
 owner_ids = [123337524]
 icon = "icons/ae2_horizon.png"
 license = "LGPL-3.0-or-later AND CC-BY-NC-SA-3.0"
-source = "https://github.com/gtlux34/ae2-horizon/tree/24478ac36e7b753b61c2a9609fa5eaaf5649af9f"
+source = "https://github.com/gtlux34/ae2-horizon/tree/9474b7d588ec6d26c4ef080a9eaa7caf888769c9"
 categories = ["storage", "technology"]
 tags = ["ae2", "me-storage", "inscriber", "certus-quartz", "meteorites"]
 
@@ -27,6 +27,6 @@ tags = ["ae2", "me-storage", "inscriber", "certus-quartz", "meteorites"]
 version = "0.8.0"
 published = "2026-12-15"
 game = "26.3"
-file = "ae2_horizon-0.8.0-wasm.hmod"
-sha256 = "1d36b879c47985a2d33f6da92ee2239f077d6788c28e791765e1f725189ff743"
+file = "ae2_horizon-0.8.0.hmod"
+sha256 = "e439a3c27bde81acf080b580282b66a9f6e4bb6c4a5ea51d09b2bbb2c90f2f4f"
 changelog = "Adds the powered Inscriber, recipes for the four reusable presses and three processors, sided automation, output export and input capacity settings."
