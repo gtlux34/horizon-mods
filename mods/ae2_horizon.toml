@@ -1,4 +1,4 @@
-id = "ae2"
+id = "ae2_horizon"
 kind = "mod"
 name = "Applied Energistics 2 (unofficial Horizon port)"
 summary = "Powered ME storage, a searchable terminal, the Inscriber and Certus Quartz meteorites for Horizon."
@@ -17,8 +17,9 @@ The [AE2 26.3.3-alpha NeoForge](https://modrinth.com/mod/ae2/version/xByGLM4z) t
 authors = ["TeamAppliedEnergistics", "AlgorithmX2 et al.", "Joeypc6"]
 owners = ["gtlux34"]
 owner_ids = [123337524]
+icon = "icons/ae2_horizon.png"
 license = "LGPL-3.0-or-later AND CC-BY-NC-SA-3.0"
-source = "https://github.com/gtlux34/ae2-horizon/tree/v0.8.0"
+source = "https://github.com/gtlux34/ae2-horizon/tree/24478ac36e7b753b61c2a9609fa5eaaf5649af9f"
 categories = ["storage", "technology"]
 tags = ["ae2", "me-storage", "inscriber", "certus-quartz", "meteorites"]
 
@@ -26,6 +27,6 @@ tags = ["ae2", "me-storage", "inscriber", "certus-quartz", "meteorites"]
 version = "0.8.0"
 published = "2026-12-15"
 game = "26.3"
-file = "ae2-horizon-inscriber-0.8.0-wasm.hmod"
-sha256 = "af4b3aed451fe68c8c6af1a38a94aea70d475779fdd2cbb05cde64d78dbcbeb4"
+file = "ae2_horizon-0.8.0-wasm.hmod"
+sha256 = "1d36b879c47985a2d33f6da92ee2239f077d6788c28e791765e1f725189ff743"
 changelog = "Adds the powered Inscriber, recipes for the four reusable presses and three processors, sided automation, output export and input capacity settings."
