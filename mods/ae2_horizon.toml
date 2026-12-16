@@ -19,7 +19,7 @@ owners = ["gtlux34"]
 owner_ids = [123337524]
 icon = "icons/ae2_horizon.png"
 license = "LGPL-3.0-or-later AND CC-BY-NC-SA-3.0"
-source = "https://github.com/gtlux34/ae2-horizon/tree/9474b7d588ec6d26c4ef080a9eaa7caf888769c9"
+source = "https://github.com/gtlux34/ae2-horizon/tree/4bddd6d3b4f31cd8f851da47948edffbdd22584f"
 categories = ["storage", "technology"]
 tags = ["ae2", "me-storage", "inscriber", "certus-quartz", "meteorites"]
 
@@ -27,6 +27,6 @@ tags = ["ae2", "me-storage", "inscriber", "certus-quartz", "meteorites"]
 version = "0.8.0"
 published = "2026-12-15"
 game = "26.3"
-file = "ae2_horizon-0.8.0.hmod"
-sha256 = "e439a3c27bde81acf080b580282b66a9f6e4bb6c4a5ea51d09b2bbb2c90f2f4f"
+file = "ae2_horizon-0.8.0-catalog.hmod"
+sha256 = "43b0705f300ee4fb78f75d64af25cc39745ebedde270025a39b9d03f4bccf9bf"
 changelog = "Adds the powered Inscriber, recipes for the four reusable presses and three processors, sided automation, output export and input capacity settings."
