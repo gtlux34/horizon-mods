@@ -24,17 +24,17 @@ categories = ["mobs", "adventure", "equipment"]
 tags = ["mutants", "bosses", "combat"]
 
 [[versions]]
-version = "0.1.0"
-published = "2026-12-29"
-game = "26.4.1"
-file = "mutantmonsters-0.1.0.hmod"
-sha256 = "27b4a0b2d3289edca822f545ad830294ed41614262a99d1e8e3f979e45eaaa60"
-changelog = "First development preview; tested spawn eggs, Chemical X brewing/conversion, skeleton attacks and shatter, Spider Pig movement, Snow Golem ice, creative tab and item localization. Known SDK and parity limitations remain."
-
-[[versions]]
 version = "0.1.1-dev.3"
 published = "2026-12-29"
 game = "26.4.1"
 file = "mutantmonsters-0.1.1-dev.3.hmod"
 sha256 = "e85f5aa2a3948246ecfe0289d5c8402c1383eed455fb9eebf5b45f48e90d2448"
 changelog = "Retained animated skeleton/crossbow and other mutant geometry, Enderman death search fix, tracker layout refinement. 63 native tests passed, isolated visuals and combat/persistence regressions verified; performance improvements are scene-specific. Known SDK and parity limitations remain."
+
+[[versions]]
+version = "0.1.0"
+published = "2026-12-29"
+game = "26.4.1"
+file = "mutantmonsters-0.1.0.hmod"
+sha256 = "27b4a0b2d3289edca822f545ad830294ed41614262a99d1e8e3f979e45eaaa60"
+changelog = "First development preview; tested spawn eggs, Chemical X brewing/conversion, skeleton attacks and shatter, Spider Pig movement, Snow Golem ice, creative tab and item localization. Known SDK and parity limitations remain."
