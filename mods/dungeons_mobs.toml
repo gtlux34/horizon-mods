@@ -25,9 +25,9 @@ categories = ["mobs", "adventure", "equipment"]
 tags = ["dungeons", "bosses", "combat"]
 
 [[versions]]
-version = "0.1.0-dev.52.7"
+version = "0.1.0-dev.52.8"
 published = "2026-12-30"
 game = "26.4.1"
-file = "dungeons_mobs-0.1.0-dev.52.7-reviewed.hmod"
-sha256 = "aded4f35e0419a77162dd6e58d95c37bd516ea9b5dfa5a28fca177dbc9b5dbf2"
+file = "dungeons_mobs-0.1.0-dev.52.8-reviewed.hmod"
+sha256 = "9a55cc1bc250646a9400730e29c5ff06f0850f94f321783cbfa96dcdc440a4d6"
 changelog = "Catalog remediation: explicit SHA-pinned CurseForge URL, correct WASM SHA-512 and root-level MIT notices; direct official CDN URL avoids cross-host redirect; all original code and licenses unchanged. WASM unchanged from dev.52.3; requires compatible Nightly; gameplay limitations unchanged."
