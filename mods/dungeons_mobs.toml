@@ -1,0 +1,31 @@
+id = "dungeons_mobs"
+kind = "mod"
+name = "Dungeons Mobs - Horizon (development)"
+summary = "Unofficial development port with Dungeons-inspired enemies, equipment and custom spawn eggs."
+description = """
+Independent development preview of [Dungeons Mobs 4.0.8-beta](https://github.com/Infamous-Misadventures/Dungeons-Mobs) by Infamous Misadventures and Patrigan.
+
+- 32 creature spawn eggs with individually created vanilla-inspired icons, and 99 items in a dedicated creative tab.
+- Equipment, armor, shields, tridents, artifact staffs, original enemy groups, and biome-specific spawning.
+- English and Brazilian Portuguese; sandboxed WebAssembly package.
+
+Core behavior of all 57 original registered entity types has been exercised in isolated tests, but the port is not complete. Known issues include jittery or fast walking animations, incorrect held-weapon/shield transforms, absent vanilla damage flash for articulated models, and incomplete Riptide, raid, structure and cross-mod parity. Use a new test world.
+
+MIT code; original mod credits and license notices retained. The original resource JAR is separately acquired through Horizon's pinned external-resource mechanism. Original third-party JAR, audio and art are not bundled. Spawn egg sprites and icon are newly made for this port.
+"""
+authors = ["Gt La"]
+owners = ["gtlux34"]
+owner_ids = [123337524]
+license = "MIT"
+source = "https://github.com/gtlux34/dungeons-mobs-horizon"
+icon = "icons/dungeons_mobs.png"
+categories = ["mobs", "adventure", "equipment"]
+tags = ["dungeons", "bosses", "combat"]
+
+[[versions]]
+version = "0.1.0-dev.52.3"
+published = "2026-12-29"
+game = "26.4.1"
+file = "dungeons_mobs-0.1.0-dev.52.3-custom-eggs.hmod"
+sha256 = "e215922c61d5febe343e08ff20f91a381042a7e0e532c58673aae7c818b83e01"
+changelog = "Initial development preview with 32 custom creature-themed spawn egg sprites, 99-item creative tab, combat and equipment core features. Known animation, held-item, damage-overlay and gameplay parity issues remain."
