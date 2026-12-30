@@ -25,12 +25,12 @@ categories = ["mobs", "adventure", "equipment"]
 tags = ["dungeons", "bosses", "combat"]
 
 [[versions]]
-version = "0.1.0-dev.76"
+version = "0.1.0-dev.76.1"
 published = "2026-12-30"
 game = "26.4.1"
-file = "dungeons_mobs-0.1.0-dev.76.hmod"
-sha256 = "889389f6eaf27cbd764889c9e533471a74a79207cc5ade8eae62c0d0f0671ded"
-changelog = "Native hurt flash, indexed retained models, animation and held-equipment adjustments. 110 native tests; six mob flash checks, 23 items and combat smoke tests, stable FPS with lower resident memory in a controlled 48-mob scene. Requires compatible Nightly 66610a2; parity incomplete."
+file = "dungeons_mobs-0.1.0-dev.76.1.hmod"
+sha256 = "11c7c0066394f2f506b73211736b27491e3a6845de4546ebcef9582e4c7696e1"
+changelog = "Native hurt flash, indexed retained models, animation and held-equipment adjustments. 110 native tests; six mob flash checks, 23 items and combat smoke tests, stable FPS with lower resident memory in a controlled 48-mob scene. Direct approved CurseForge CDN URL. Requires compatible Nightly 66610a2; parity incomplete."
 
 [[versions]]
 version = "0.1.0-dev.52.8"
